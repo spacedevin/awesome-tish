@@ -36,7 +36,6 @@ A curated list of awesome things related to the [Tish](https://tishlang.com/) pr
 - [tishdoc-parse](https://github.com/tishlang/tishdoc-parse) - Markdown and tishdoc parser with MDX/YAML/JSON frontmatter support.
 - [tishdoc-render-html](https://github.com/tishlang/tishdoc-render-html) - HTML renderer for tishdoc.
 - [tish-syntax-highlight](https://github.com/tishlang/tish-syntax-highlight) - Syntax highlighting for tish.
-- [.github](https://github.com/tishlang/.github) - Org-wide community health defaults (issue templates, etc.) for tishlang repos.
 
 ## Education & Playgrounds
 
